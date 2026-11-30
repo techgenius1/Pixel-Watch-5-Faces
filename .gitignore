@@ -1,0 +1,10 @@
+# Signing & build artifacts
+keystore/
+*.jks
+*.keystore
+*.idsig
+build/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
