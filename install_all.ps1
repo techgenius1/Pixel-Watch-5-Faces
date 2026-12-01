@@ -13,6 +13,27 @@ $apks = @(
     @{ File = '08_reveal.apk'; Name = 'Reveal' }
     @{ File = '09_scanalog.apk'; Name = 'Stephen Curry' }
     @{ File = '10_weave.apk'; Name = 'Weave' }
+    @{ File = '11_abstract.apk'; Name = 'Abstract' }
+    @{ File = '12_accessible.apk'; Name = 'Large Scale' }
+    @{ File = '13_adventure.apk'; Name = 'Adventure' }
+    @{ File = '14_analogarc.apk'; Name = 'Analog Arcs' }
+    @{ File = '15_analogbold.apk'; Name = 'Analog Bold' }
+    @{ File = '16_analogclassic.apk'; Name = 'Analog' }
+    @{ File = '17_vista.apk'; Name = 'Vista' }
+    @{ File = '18_field.apk'; Name = 'Field' }
+    @{ File = '19_bolddigital.apk'; Name = 'Digital Bold' }
+    @{ File = '20_pacific.apk'; Name = 'Pacific' }
+    @{ File = '21_pilot.apk'; Name = 'Pilot' }
+    @{ File = '22_pilotbold.apk'; Name = 'Pilot Bold' }
+    @{ File = '23_colorform.apk'; Name = 'Colorform' }
+    @{ File = '24_rotation.apk'; Name = 'Rotation' }
+    @{ File = '25_shapes.apk'; Name = 'Shapes' }
+    @{ File = '26_ink.apk'; Name = 'Ink' }
+    @{ File = '27_radial.apk'; Name = 'Radial' }
+    @{ File = '28_track.apk'; Name = 'Track' }
+    @{ File = '29_prime.apk'; Name = 'Prime' }
+    @{ File = '30_artsandculture.apk'; Name = 'Arts & Culture' }
+    @{ File = '31_create.apk'; Name = 'Create' }
 )
 foreach ($item in $apks) {
     $path = Join-Path $apkDir $item.File
